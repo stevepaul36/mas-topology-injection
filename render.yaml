@@ -1,0 +1,6 @@
+services:
+  - type: web
+    runtime: static
+    name: mas-topology-injection
+    buildCommand: echo "static"
+    staticPublishPath: ./site
